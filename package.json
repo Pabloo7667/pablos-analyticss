@@ -1,13 +1,9 @@
 {
-  "name": "pablos-backend",
+  "name": "pablos-analytics",
   "version": "1.0.0",
-  "main": "server.js",
+  "private": true,
   "scripts": {
-    "start": "node server.js"
-  },
-  "dependencies": {
-    "cors": "^2.8.5",
-    "express": "^4.18.2",
-    "ws": "^8.13.0"
+    "build": "echo 'No build needed'",
+    "start": "echo 'start'"
   }
 }
